@@ -326,7 +326,7 @@ export default function ShakesPage() {
         </div>
 
         <div className="ice-footer-bottom">
-          © {new Date().getFullYear()} Molvi On Snacks.
+          © 2026 Molvi On Snacks.
           All Rights Reserved.
         </div>
 
