@@ -13,7 +13,8 @@ type Product = {
   category: "ice" | "shakes" | "samosas";
 };
 
-const PHONE = "923000000000";
+const PHONE = "923272819101";
+const EMAIL = "iam.arslan.laghari@gmail.com";
 
 const orderUrl = () => "/order";
 
@@ -537,10 +538,17 @@ export default function HomePage() {
           <b>Contact</b>
           <a href="/contact">Contact Us</a>
           <a href="/order">Order Now</a>
-          <a href={`tel:+${PHONE}`}>+92 300 0000000</a>
-          <a href="mailto:info@example.com">info@example.com</a>
+          <a href={`tel:+${PHONE}`}>+92 327 2819101</a>
+          <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
         </div>
       </footer>
+
+      {/* DEVELOPER CREDIT */}
+      <div className="made-by">
+        Website crafted by <span>Arslan Laghari</span>
+        <span className="credit-dot">✦</span>
+        Portfolio Project
+      </div>
     </>
   );
 }

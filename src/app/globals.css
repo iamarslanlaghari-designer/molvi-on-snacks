@@ -1849,3 +1849,26 @@ body::after{background:linear-gradient(90deg,#ff9fbd70,transparent 14%,transpare
   animation: none !important;
   transition: none !important;
 }
+
+/* Developer credit */
+.made-by {
+  width: 100%;
+  padding: 17px 20px;
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.7;
+  letter-spacing: 0.3px;
+}
+
+.made-by span:first-of-type {
+  color: #ff8a00;
+  font-weight: 700;
+}
+
+.made-by .credit-dot {
+  display: inline-block;
+  margin: 0 9px;
+  color: #ff8a00;
+}
